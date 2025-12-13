@@ -1,0 +1,5 @@
+{
+  "name": "TripScraper.ai",
+  "description": "A scraping-first, personalized holiday and business trip planner that aggregates data from top travel sources into a single intelligent dashboard.",
+  "requestFramePermissions": []
+}
