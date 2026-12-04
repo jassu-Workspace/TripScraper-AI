@@ -28,17 +28,6 @@ The platform simulates real-world travel data scraping while maintaining **stric
 
 ## ✨ Key Highlights
 
-<<<<<<< HEAD
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-"# TripScraper-AI" 
-"# SynapseCode-AI" 
-"# SynapseCode-AI" 
-"# SynapseCode-AI" 
-=======
 - 🤖 **AI-Powered Itinerary Generation** using Google Gemini 2.5 Flash  
 - 💸 **Smart Budget Optimization** with automatic transport downgrading  
 - 💼 **Business Travel Support** with meeting schedule integration  
@@ -194,5 +183,3 @@ The platform simulates real-world travel data scraping while maintaining **stric
     officeHours: string
   }
 }
->>>>>>> 84e52c32b38d259ca2035e28bd880bb94b9ad532
-"# TripScraper-AI" 
